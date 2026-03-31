@@ -1,0 +1,6 @@
+@MKT_ISeaAPI_HostAddress = http://localhost:5217
+
+GET {{MKT_ISeaAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
